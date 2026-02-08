@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Дмитрий Соколов</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <div class="image">   
+      <img src="Фото.jpg" alt="Фото" class="profile-pic" width="400px" >
+      <h1 class="title">Дмитрий <span class="accent">Соколов</span></h1>
+    </div>
+
+    <div class="audio-controls" aria-label="Background audio controls">
+      <button id="audio-toggle" class="audio-btn" aria-pressed="false" title="Toggle sound">🔈</button>
+      <input id="volume-slider" type="range" min="0" max="1" step="0.01" value="0.5" aria-label="Volume" />
+    </div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
